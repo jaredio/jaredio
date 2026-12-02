@@ -1,28 +1,29 @@
-### hey, i'm jared
+## Hey, I'm Jared
 
-i used to fix computers for a living. now i automate the boring parts and learn how the cloud actually works, one broken deployment at a time.
+I used to fix computers for a living. Now I'm learning how the cloud actually works, mostly by building things in Azure, breaking them, and writing down what happened.
 
-houston, tx. looking for my next role in cloud / IT ops.
+Based in Houston. Looking for my next role in cloud or IT operations.
 
-#### now
+---
 
-- working through the AZ-104 labs in my own azure subscription and writing down everything that breaks → [azure-admin-labs](https://github.com/jaredio/azure-admin-labs)
-- writing about learning cloud from zero at [cold start](https://jaredio.github.io)
+### The labs
 
-#### things i've built
+**[azure-admin-labs](https://github.com/jaredio/azure-admin-labs)**
+I'm working through Microsoft's AZ-104 labs in my own Azure subscription instead of a sandbox. Every lab gets a write-up: what I built, what went wrong, and what I'd want to remember. So far that's identity, RBAC, policy, ARM and Bicep, and networking, plus a few failed deployments I learned more from than the ones that worked.
 
-**[windows-hybrid-lab](https://github.com/jaredio/windows-hybrid-lab)**: two active directory forests in azure, deployed with bicep. trusts, dns, dhcp, wsus, a certificate authority, entra connect. a small enterprise you can stand up and tear down in an afternoon.
+**[windows-hybrid-lab](https://github.com/jaredio/windows-hybrid-lab)**
+Two Active Directory forests in Azure, deployed with Bicep and connected by VNet peering and a forest trust. DNS, DHCP, WSUS, a certificate authority, and Entra Connect. A small enterprise I can stand up and tear down in an afternoon.
 
-**[galxi](https://github.com/jaredio/galxi)**: a canvas for sketching cloud network topologies. react, typescript, d3.
+### The blog
 
-**[immersion](https://github.com/jaredio/immersion)**: a browser extension for watching several kick streams in one layout. no analytics, no backend.
+**[Cold Start](https://jaredio.github.io)**
+Learning cloud from zero, in writing. If I can't explain something in a post, I don't really understand it yet.
 
-**blackbox** (private, happy to demo): automates video editing projects in capcut. reverse-engineered the project format so an LLM can assemble the timeline.
+### Immersion
 
-#### toolbox
+**[immersion](https://github.com/jaredio/immersion)**
+A browser extension that gives Kick a cleaner look and lets you watch several streams in one layout. Saved setups, per-stream audio, a floating search window, and tracker blocking. No analytics and no backend. Works in Firefox, Chrome, and Edge.
 
-azure · bicep · azure cli · powershell · active directory · entra id · dns / dhcp · python · typescript · git
+---
 
-#### before this
-
-a couple of years as a computer technician. imaging, repairs, networking issues, and a lot of documentation. it's where i learned to read the error message first.
+**Toolbox:** Azure · Bicep · Azure CLI · PowerShell · Active Directory · Entra ID · Python · TypeScript · Git
